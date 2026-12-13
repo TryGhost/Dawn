@@ -118,7 +118,7 @@
         "gulp-zip": "5.1.0",
         "ordered-read-streams": "2.0.0",
         "postcss": "8.5.34",
-        "postcss-easy-import": "4.0.0",
+        "postcss-import": "17.0.1",
         "pump": "3.0.4"
     }
 }
